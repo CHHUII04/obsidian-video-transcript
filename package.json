@@ -1,0 +1,29 @@
+{
+  "name": "obsidian-video-transcript",
+  "version": "2.0.0",
+  "description": "Transcribe YouTube, Bilibili, Douyin, XiaoHongShu, and podcast media into Obsidian notes.",
+  "main": "main.js",
+  "type": "commonjs",
+  "private": false,
+  "license": "MIT",
+  "author": "Video Transcript contributors",
+  "keywords": [
+    "obsidian",
+    "obsidian-plugin",
+    "transcript",
+    "yt-dlp",
+    "whisper",
+    "groq",
+    "bilibili",
+    "douyin",
+    "xiaohongshu"
+  ],
+  "scripts": {
+    "test": "node scripts/run-tests.mjs",
+    "build": "node scripts/build.mjs",
+    "prepare-release": "node scripts/build.mjs --dist"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

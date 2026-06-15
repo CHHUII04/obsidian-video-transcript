@@ -1,0 +1,8 @@
+plans/
+tests/
+scripts/
+.github/
+.env
+.env.*
+data.json
+*.log

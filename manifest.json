@@ -1,0 +1,10 @@
+{
+  "id": "video-transcript",
+  "name": "Video Transcript",
+  "version": "2.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "转录 YouTube、B站、抖音视频和播客到 Obsidian 笔记。左右分栏浏览，手动加入队列转录。",
+  "author": "Video Transcript contributors",
+  "authorUrl": "",
+  "isDesktopOnly": true
+}
